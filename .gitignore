@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+results/
+.ipynb_checkpoints/
+
+# Vercel / editors
+.vercel
+.DS_Store
+node_modules/
